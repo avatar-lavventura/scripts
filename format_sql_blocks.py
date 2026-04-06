@@ -5,7 +5,8 @@ Format SQL blocks embedded in Python triple-quoted strings.
 Targets strings that start with:
     \"\"\"--sql
 or:
-    '''--sql
+    '''
+    --sql
 
 The formatter:
 - keeps --sql marker on its own line (SQL safety)
